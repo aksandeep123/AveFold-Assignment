@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandeep Vishwakarma | Developer Profile</title>
+<style>
+:root{color-scheme:light;--bg:#eef2fa;--card:#fff;--text:#17243d;--muted:#52627a;--line:#dce4f0;--accent:#414cbe;--chip:#edf1ff;--shadow:0 24px 65px #27376c24}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101725;--card:#1a2435;--text:#f0f4ff;--muted:#b4c2d9;--line:#34435b;--accent:#aab5ff;--chip:#273654;--shadow:0 24px 65px #0005}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 10% 10%,#667ee52a,transparent 45%),var(--bg);color:var(--text);transition:background-color .25s,color .25s}
+.shell{width:min(100% - 40px,860px);margin:auto;padding:32px 0 64px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.03em}
+.mark{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#4855ce;color:white}
+button{font:inherit;cursor:pointer;color:var(--text);background:var(--card);border:1px solid var(--line);transition:border-color .2s,background-color .25s}
+button:hover{border-color:var(--accent)}
+button:focus-visible{outline:3px solid #7585ff;outline-offset:4px}
+.theme{padding:10px 15px;border-radius:999px;font-size:.875rem;font-weight:600}
+main{display:flex;justify-content:center}
+.card{width:min(100%,640px);overflow:hidden;border:1px solid var(--line);border-radius:26px;background:var(--card);box-shadow:var(--shadow);transition:background-color .25s,border-color .25s}
+.banner{height:150px;position:relative;overflow:hidden;background:linear-gradient(120deg,#283990,#515bd3 55%,#19a6a2)}
+.banner:before,.banner:after{content:"";position:absolute;border:1px solid #ffffff35;border-radius:50%;width:360px;height:360px;right:-60px;top:-235px;box-shadow:0 0 0 28px #ffffff0c,0 0 0 56px #ffffff0a,0 0 0 84px #ffffff08}
+.banner:after{left:-160px;top:65px;width:260px;height:260px}
+.content{padding:0 36px 36px}
+.avatar{display:grid;place-items:center;width:88px;height:88px;margin-top:-44px;position:relative;border:5px solid var(--card);border-radius:25px;background:linear-gradient(135deg,#343eaa,#147e83);color:white;font-size:1.8rem;font-weight:700}
+.eyebrow{margin:22px 0 8px;color:var(--accent);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+h1{margin:0;font-size:clamp(1.9rem,5vw,2.75rem);line-height:1.12;letter-spacing:-.055em}
+.role{margin:10px 0 0;color:var(--muted);font-size:clamp(1rem,2.8vw,1.15rem);line-height:1.5}
+.skills,.about{border-top:1px solid var(--line);margin-top:26px;padding-top:22px}
+h2{margin:0 0 12px;font-size:1rem}
+.tags{display:flex;flex-wrap:wrap;gap:9px;list-style:none;margin:0;padding:0}
+.tags li{padding:8px 14px;border-radius:999px;background:var(--chip);color:var(--accent);font-size:.9rem;font-weight:650}
+.about-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;border-radius:12px;padding:13px 16px;font-weight:650;text-align:left}
+.chevron{width:18px;height:18px;transition:transform .25s}
+[aria-expanded=true] .chevron{transform:rotate(180deg)}
+.about-panel{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .25s,opacity .25s}
+.about-panel.open{grid-template-rows:1fr;opacity:1}
+.panel-inner{overflow:hidden}
+.panel-inner p{margin:14px 0 0;color:var(--muted);line-height:1.65}
+@media(max-width:600px){.shell{width:calc(100% - 28px);padding-top:20px}header{margin-bottom:28px}.banner{height:120px}.content{padding:0 22px 24px}.card{border-radius:20px}.brand{font-size:.95rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+<div class="brand"><span class="mark" aria-hidden="true">&lt;/&gt;</span>Developer Profile</div>
+<button class="theme" id="theme-toggle" type="button">Dark mode</button>
+</header>
+<main>
+<article class="card" aria-labelledby="profile-name">
+<div class="banner" aria-hidden="true"></div>
+<div class="content">
+<div class="avatar" aria-hidden="true">SV</div>
+<p class="eyebrow">Personal profile</p>
+<h1 id="profile-name">Sandeep Vishwakarma</h1>
+<p class="role">Software Engineer | Full Stack Developer</p>
+<section class="skills" aria-labelledby="skills-heading">
+<h2 id="skills-heading">Technical skills</h2>
+<ul class="tags"><li>Python</li><li>React.js</li><li>Node.js</li></ul>
+</section>
+<section class="about" aria-label="About me">
+<button class="about-toggle" id="about-toggle" type="button" aria-expanded="false" aria-controls="about-panel"><span id="about-label">Show About Me</span><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+<div class="about-panel" id="about-panel" aria-hidden="true"><div class="panel-inner"><p>I am a software engineer and full stack developer working with Python, React.js, and Node.js to build modern web applications.</p></div></div>
+</section>
+</div>
+</article>
+</main>
+</div>
+<script>
+const root=document.documentElement;
+const themeButton=document.getElementById('theme-toggle');
+function setTheme(theme){
+  root.dataset.theme=theme;
+  themeButton.textContent=theme==='dark'?'Light mode':'Dark mode';
+}
+let savedTheme;
+try{savedTheme=localStorage.getItem('profile-theme')}catch{}
+setTheme(savedTheme==='dark'||savedTheme==='light'?savedTheme:window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+themeButton.addEventListener('click',()=>{
+  const theme=root.dataset.theme==='dark'?'light':'dark';
+  setTheme(theme);
+  try{localStorage.setItem('profile-theme',theme)}catch{}
+});
+const aboutButton=document.getElementById('about-toggle');
+const panel=document.getElementById('about-panel');
+aboutButton.addEventListener('click',()=>{
+  const open=aboutButton.getAttribute('aria-expanded')!=='true';
+  aboutButton.setAttribute('aria-expanded',String(open));
+  panel.setAttribute('aria-hidden',String(!open));
+  panel.classList.toggle('open',open);
+  document.getElementById('about-label').textContent=open?'Hide About Me':'Show About Me';
+});
+</script>
+</body>
+</html>
